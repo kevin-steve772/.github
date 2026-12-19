@@ -14,3 +14,5 @@
 - 个人网站: [https://kevin-steve772.github.io](https://kevin-steve772.github.io)
 
 [![Tokens Stats](https://tokens.ci/api/embed/kevin-steve772/svg?template=graph&today=1&tokens=compact&cost=compact)](https://tokens.ci/u/kevin-steve772)
+
+![Tokens wrapped 2026](../tokens-wrapped-2026-kevin-steve772-navy.png)
